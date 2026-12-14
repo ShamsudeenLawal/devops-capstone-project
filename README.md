@@ -28,7 +28,7 @@ The project applies software development and DevOps practices, including automat
 Clone the repository:
 
 ```bash
-git clone [<repository-url>](https://github.com/ShamsudeenLawal/devops-capstone-project)
+git clone https://github.com/ShamsudeenLawal/devops-capstone-project
 cd devops-capstone-project
 ```
 
